@@ -1,0 +1,5 @@
+This is a test file.
+It contains multiple lines.
+Some lines have the word "hello" in them.
+We will replace "hello" with "goodbye".
+Just checking if hello appears again.
