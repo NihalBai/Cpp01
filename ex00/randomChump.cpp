@@ -6,7 +6,7 @@
 /*   By: nbaidaou <nbaidaou@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/09/12 14:10:39 by nbaidaou          #+#    #+#             */
-/*   Updated: 2025/09/12 14:10:40 by nbaidaou         ###   ########.fr       */
+/*   Updated: 2025/09/12 14:27:19 by nbaidaou         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,6 @@
 
 
 void randomChump(std::string name) {
-    Zombie temp(name);
-    temp.announce();
+    Zombie t(name);
+    t.announce();
 }
